@@ -1,0 +1,6 @@
+{
+  "name": "Harf Maceraları - Türkçe Harf Öğrenme Oyunu",
+  "description": "Çocuklar için Türkçe harfleri çizerek yazmayı, seslendirerek telaffuzu ve kelimelerle okumayı öğreten interaktif eğitici oyun.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
